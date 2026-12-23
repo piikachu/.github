@@ -11,7 +11,7 @@
   <td align="center" width="108"><a href="https://github.com/piggggggggy"><img src="https://github.com/piggggggggy.png?size=160" width="80" height="80" alt="용태" /><br><b>용태</b></a></td>
   <td align="center" width="108"><a href="https://github.com/nemobim"><img src="https://github.com/nemobim.png?size=160" width="80" height="80" alt="도은" /><br><b>도은</b></a></td>
   <td align="center" width="108"><a href="https://github.com/naringst"><img src="https://github.com/naringst.png?size=160" width="80" height="80" alt="나리" /><br><b>나리</b></a></td>
-  <td align="center" width="108"><img src="./heart.svg" width="80" height="80" alt="진아" /><br><b>진아</b></td>
+  <td align="center" width="108"><a href="https://github.com/jina-00"><img src="https://github.com/jina-00.png?size=160" width="80" height="80" alt="진아" /><br><b>진아</b></a></td>
   <td align="center" width="108"><a href="https://github.com/junijaei"><img src="https://github.com/junijaei.png?size=160" width="80" height="80" alt="희재" /><br><b>희재</b></a></td>
 </tr>
 </table>
